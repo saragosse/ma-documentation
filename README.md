@@ -5,4 +5,4 @@ Bonjour, ceci est ma première documentation sur GitHub !
 - Rédiger des fiches pratiques en **Markdown**
 
 ## Mes fiches pratiques 
-- [Mémo des commandes Git & GitHub] (memo-git.md)
+- [Mémo des commandes Git & GitHub](memo-git.md)
