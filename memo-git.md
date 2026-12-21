@@ -1,5 +1,5 @@
-markdown 
-#Mémo de commandes Git & GitHub
+
+# Mémo des commandes Git & GitHub
 
 Voici les commandes essentielles pour gérer ma documentation depuis WSL. 
 
