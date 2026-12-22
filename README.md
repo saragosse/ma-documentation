@@ -6,3 +6,4 @@ Bonjour, ceci est ma première documentation sur GitHub !
 
 ## Mes fiches pratiques 
 - [Mémo des commandes Git & GitHub](memo-git.md)
+- [Mémo de la syntaxe Markdown](memo-markdown.md)
